@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus001</string>
+    <string name="main_subtitle">碎片时间督促悬浮窗工具</string>
+    <string name="overlay_permission_granted">悬浮窗权限：已授权</string>
+    <string name="overlay_permission_missing">悬浮窗权限：未授权</string>
+    <string name="request_overlay_permission">申请悬浮窗权限</string>
+    <string name="start_overlay">启动悬浮窗</string>
+    <string name="stop_overlay">停止悬浮窗</string>
+    <string name="total_time_placeholder">专注 00:00:00</string>
+    <string name="after_rest_placeholder">休息后 00:00:00</string>
+    <string name="total_time_format">专注 %1$s</string>
+    <string name="after_rest_format">休息后 %1$s</string>
+    <string name="resting_status">休息中</string>
+    <string name="start_rest">休息</string>
+    <string name="end_rest">返回</string>
+    <string name="end_overlay">×</string>
+    <string name="rest_started">已开始休息</string>
+    <string name="rest_finished">休息已结束</string>
+    <string name="rest_reminder_message">Hello 👋</string>
+    <string name="notification_channel_name">Focus001 悬浮窗</string>
+    <string name="notification_title">Focus001 正在运行</string>
+    <string name="notification_text">悬浮窗已开启</string>
+</resources>

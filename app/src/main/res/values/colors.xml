@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F7F8FA</color>
+    <color name="text_primary">#15171A</color>
+    <color name="text_secondary">#5F6872</color>
+    <color name="overlay_background">#E6FFFFFF</color>
+    <color name="overlay_stroke">#33A0A0A0</color>
+    <color name="overlay_text_primary">#1D1D1F</color>
+    <color name="overlay_text_secondary">#6E6E73</color>
+    <color name="overlay_resting_text">#FF9500</color>
+    <color name="button_rest">#34C759</color>
+    <color name="button_return">#FF9500</color>
+    <color name="button_close">#8E8E93</color>
+    <color name="button_text_on_color">#FFFFFFFF</color>
+    <color name="launcher_background">#2C6BED</color>
+    <color name="rest_reminder_background">#FFB340</color>
+    <color name="rest_reminder_text">#1B1200</color>
+</resources>

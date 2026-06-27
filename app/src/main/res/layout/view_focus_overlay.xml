@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayRoot"
+    android:layout_width="176dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_overlay"
+    android:elevation="8dp"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:id="@+id/dragHandle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="7dp">
+
+        <TextView
+            android:id="@+id/totalTimeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/total_time_placeholder"
+            android:textColor="@color/overlay_text_primary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/afterRestText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/after_rest_placeholder"
+            android:textColor="@color/overlay_text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/startRestButton"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_button_rest"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="@string/start_rest"
+            android:textColor="@color/button_text_on_color"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/endButton"
+            android:layout_width="42dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_button_close"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="@string/end_overlay"
+            android:textColor="@color/button_text_on_color"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</LinearLayout>
